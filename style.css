@@ -1,0 +1,157 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+html,
+body {
+
+    width: 100%;
+    height: 100%;
+}
+
+.main {
+    width: 100%;
+    height: 100%;
+}
+
+.nav-bar1 {
+    width: 100%;
+    height: 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 30px 0px 30px;
+    box-sizing: border-box;
+
+}
+
+.circle {
+    display: flex;
+    gap: 1px;
+}
+
+.gola {
+    width: 20px;
+    height: 20px;
+    background-color: black;
+    border-radius: 50%;
+}
+
+.main-menu {
+    display: flex;
+    gap: 30px;
+    margin-right: 20px;
+    font-size: small;
+    font-weight: 400;
+}
+
+.main-menu span {
+    color: gray;
+}
+
+.nav-bar2 {
+    display: flex;
+    /* background-color: red; */
+    width: 100%;
+    height: 40px;
+    padding: 10px 10px 10px 30px;
+    box-sizing: border-box;
+    align-items: flex-start;
+    gap: 70px;
+    font-size: small;
+    font-weight: 100;
+    text-transform: uppercase;
+}
+
+.lower {
+    width: 100%;
+    height: calc(100% - 80px);
+
+}
+
+.mid-lower {
+    width: 100%;
+    height: 40%;
+
+}
+
+.uper-text {
+    display: flex;
+    gap: 40px;
+    width: 100%;
+}
+
+.uper-text h1 {
+    font-size: 20px;
+    font-weight: 100;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.uper-text h1 span {
+    color: rgb(110, 110, 110);
+}
+
+.lower-text {
+    display: flex;
+    flex-direction: row;
+    gap: 60px;
+}
+
+.lower-text h1 {
+    font-size: 120px;
+    font-weight: 100;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.content {
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    height: 100%;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 30px 0px 0px 20px
+}
+
+.content::-webkit-scrollbar {
+    background-color: transparent;
+    height: 7px;
+}
+
+.content::-webkit-scrollbar-thumb {
+    background-color: rgb(246, 201, 1);
+
+}
+
+.small-content {
+    flex-shrink: 0;
+    width: 60%;
+    height: 100%;
+}
+
+.bottom-lower {
+    width: 100%;
+    height: 60%;
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+}
+
+.bottom-lower::-webkit-scrollbar{
+    background-color: transparent;
+    width: 10px;
+    
+}
+.bottom-lower::-webkit-scrollbar-thumb{
+    background-color: orange;
+    
+}
+.bottom-lower img{
+    flex-shrink: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
